@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title> Music Player</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <div class="player">
+    <h1>🎵 My Music Player App</h1>
+
+    <!-- Now Playing -->
+    <p id="nowPlaying">Now Playing: None</p>
+    <p id="songCount"></p>
+
+    <!-- Search -->
+    <input type="text" id="search" placeholder="Search by title or genre...">
+
+    <!-- Category -->
+    <select id="category">
+      <option value="all">All</option>
+      <option value="Pop">Pop</option>
+      <option value="Rock">Rock</option>
+    </select>
+
+    <!-- Playlist -->
+    <ul id="playlist"></ul>
+
+    <!-- Controls -->
+    <div class="controls">
+      <button onclick="prevSong()">⏮</button>
+      <button onclick="playPause()" id="playBtn">▶</button>
+      <button onclick="nextSong()">⏭</button>
+    </div>
+
+    <!-- Progress Bar -->
+    <input type="range" id="progress" value="0">
+
+    <!-- Volume -->
+    <input type="range" min="0" max="1" step="0.1"
+           onchange="setVolume(this.value)">
+
+    <audio id="audio"></audio>
+  </div>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
